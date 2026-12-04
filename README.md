@@ -10,7 +10,7 @@ Especialista DevSecOps • Automação • Observabilidade
 
 - João Pessoa — PB  
 - Pai da Morgana (futura causadora de UPDATE sem WHERE)  
-- Especialista DevSecOps — Inorpel Cybersecurity  
+- Especialista DevSecOps
 - Sistemas para Internet — Estácio  
 
 <p align="center">
